@@ -2,12 +2,12 @@
 
 离线 Windows 图解背单词应用。以《DK 英语 10000 词》的 422 个场景为学习单位，提供背诵、默写与听力三种模式，学习进度、复习计划与单词笔记均保存在本机。
 
-> 当前版本：0.1.0
+> 当前版本：0.2.0
 
 ## 下载与安装
 
 - 系统要求：Windows 10 / 11 x64
-- 快速下载：[**PicVocab 0.1.0**](https://github.com/Valerie-space/picvocab/releases/download/v0.1.0/PicVocab_0.1.0_x64-setup.exe)
+- 快速下载：[**PicVocab 0.2.0**](https://github.com/Valerie-space/picvocab/releases/download/v0.2.0/PicVocab_0.2.0_x64-setup.exe)
 
 ## 使用文档
 
